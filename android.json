@@ -1,4 +1,4 @@
 {
- "signed": "{\"platform\": \"android\", \"build\": 365, \"version\": \"1.0.365\", \"url\": \"https://github.com/uabordercrossing/tgdrive-releases/releases/download/v1.0.365/TgDrive-1.0.365.apk\", \"size\": 20914732, \"sha256\": \"22ebc7beeb82daff7718b9ab28ee5f58a7c1ec3fd252f031aef2ae13bcfcea4f\", \"notes\": [\"Кнопка «Доступно обновление»: новая версия ставится из приложения\", \"«Открыть в Telegram» у файла в облаке: открывает сообщение с этим файлом\", \"Несколько файлов, пересланных боту вместе, сразу видны на всех устройствах\", \"Нижняя панель стала ниже\"]}",
- "sig": "b0db7b67e61887c9f04d80ac3df65e60d0486accd83ff343eaa6699390904bf8f67ccd5c37cac0dae1ab176be97f1b28deba6af1534138091629c7bcc999f50a"
+ "signed": "{\"platform\": \"android\", \"build\": 389, \"version\": \"1.0.389\", \"url\": \"https://github.com/uabordercrossing/tgdrive-releases/releases/download/v1.0.389/TgDrive-1.0.389.apk\", \"size\": 21240356, \"sha256\": \"12da3392414f7d58fc7410af111c9384a390ab6bc6b9f241db422cedd35e3228\", \"notes\": [\"Синхронизация: телефон сам отправляет новое из выбранных папок по графику\", \"Нижняя панель стала ниже\"]}",
+ "sig": "4728938790b964a17d036e438a45ce75af5942a48547641b85dd92857835148925eab02591ee77f91fb0fb23fa2410e0a1470aae7c31f2ef6f887aa93083940a"
 }
