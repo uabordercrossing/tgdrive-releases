@@ -1,4 +1,4 @@
 {
- "signed": "{\"platform\": \"android\", \"build\": 389, \"version\": \"1.0.389\", \"url\": \"https://github.com/uabordercrossing/tgdrive-releases/releases/download/v1.0.389/TgDrive-1.0.389.apk\", \"size\": 21240356, \"sha256\": \"12da3392414f7d58fc7410af111c9384a390ab6bc6b9f241db422cedd35e3228\", \"notes\": [\"Синхронизация: телефон сам отправляет новое из выбранных папок по графику\", \"Нижняя панель стала ниже\"]}",
- "sig": "4728938790b964a17d036e438a45ce75af5942a48547641b85dd92857835148925eab02591ee77f91fb0fb23fa2410e0a1470aae7c31f2ef6f887aa93083940a"
+ "signed": "{\"platform\": \"android\", \"build\": 410, \"version\": \"1.0.410\", \"url\": \"https://github.com/uabordercrossing/tgdrive-releases/releases/download/v1.0.410/TgDrive-1.0.410.apk\", \"size\": 21507880, \"sha256\": \"9d0d0371984d97dbd67ead7ce0e51a926aa7d03f1a5489f5433b6056c4c992f1\", \"notes\": [\"Вход без токена бота: войди по номеру телефона и выбери бота из списка\", \"Если бота или группы нет, программа создаст их сама\", \"Настройки и обновление доступны до входа\"]}",
+ "sig": "8da11a60b89aa8d11e339c66c90191e572283e93085b622ed3af98d441653df3e8b03eb113bf793e91ebd24cb5eaea3356521a1105f5d53847bec9cb30ad6b0e"
 }
