@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="ru" class="night">
+<head>
+<meta charset="utf-8">
+<title>TgDrive</title>
+<meta name="claude:search" content="Сайт программы TgDrive: облачный диск поверх Telegram для Windows, Mac, Android и iPhone. Тёмная страница со стеклянными панелями: живой макет окна, разбор возможностей, 13 тем, которые перекрашивают весь сайт, настройка, вопросы и кнопки скачивания с пометкой «Скоро». Лендинг, презентация приложения, product landing page.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Безлимитное облако в вашем Telegram. Храните сколько угодно файлов любого размера и открывайте их с любого устройства.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 34 34'%3E%3Crect width='34' height='34' rx='9' fill='%231b74cb'/%3E%3Cpath fill='%23fff' d='M11 24.5a5.500 5.500 0 0 1-.7-10.950 7.200 7.200 0 0 1 13.800 1.350A4.850 4.850 0 0 1 23.700 24.500z'/%3E%3Cpath fill='%231b74cb' d='m21.500 14.800-9.700 3.800 2.900 1 1 3 1.500-1.900 2.700 1.900z'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geologica:wght@500;600;700&family=Onest:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="wall" aria-hidden="true"></div>
+<a class="skip" href="#main">К содержанию</a>
+
+<header id="nav" class="glass">
+  <a class="brand" href="#top"><span data-logo></span>TgDrive</a>
+  <nav aria-label="Разделы">
+    <a href="#sync">Возможности</a><a href="#themes">Темы</a><a href="#start">Настройка</a><a href="#faq">Вопросы</a>
+  </nav>
+  <a class="btn main" href="#download">Скачать</a>
+</header>
+
+<main id="main">
+
+<section id="top" class="wrap hero" data-trail="hero">
+  <div class="lead">
+    <h1>Безлимитное облако в&nbsp;вашем Telegram</h1>
+    <div>
+      <p>Храните сколько угодно. TgDrive сам отправляет папки в вашу закрытую группу, а открыть файлы можно с любого устройства: с поиском, превью и прежними версиями.</p>
+      <div class="gets" data-gets></div>
+    </div>
+  </div>
+
+  <div class="stage">
+    <div id="win" class="win" role="group" aria-label="Макет окна TgDrive, его можно понажимать">
+      <aside class="glass side" id="side"></aside>
+      <div class="mid">
+        <div class="glass bar"><b id="where">Облако</b>
+          <label class="find"><span data-i="search"></span><input id="q" type="search" placeholder="Поиск" autocomplete="off" aria-label="Поиск по файлам в макете"></label>
+          <a class="ib" href="#themes" aria-label="Оформление" title="Оформление"><span data-i="paint"></span></a>
+        </div>
+        <div class="chips" id="chips" role="group" aria-label="Тип файла"></div>
+        <div class="grid" id="grid"></div>
+        <div class="glass dock"><span data-i="up"></span><div><b id="upn"></b><small id="ups"></small><i><u id="upb"></u></i></div></div>
+      </div>
+      <aside class="glass info" id="info" aria-live="polite" hidden></aside>
+    </div>
+    <div class="phone" id="phone" aria-hidden="true"></div>
+  </div>
+  <p class="note">Окно можно понажимать. Файлы в нём вымышленные.</p>
+</section>
+
+<section id="endless" class="wrap endless">
+  <div class="pane core">
+    <h2>Свобода без ограничений</h2>
+    <p>Складывайте всю жизнь целиком: фото, фильмы, проекты, архивы. TgDrive не считает гигабайты и берёт файлы любого размера.</p>
+  </div>
+</section>
+
+<section id="sync" class="sheet" data-trail="loop"><div class="wrap two">
+  <div class="txt">
+    <h2>Сохранили файл, и&nbsp;копия уже в облаке</h2>
+    <p>Отметьте папку один раз. Новые и изменённые файлы уходят в Telegram сами, а каждая правка становится отдельной версией. Старые версии остаются, любую можно скачать.</p>
+    <p>Удалили файл с диска? В облаке он останется с пометкой «Только в облаке», а кнопка «Вернуть на место» положит его обратно.</p>
+  </div>
+  <div class="vers" id="vers"></div>
+</div></section>
+
+<section id="space" class="wrap pair" data-trail="down">
+  <article class="pane free" id="free">
+    <h2>Место на диске возвращается</h2>
+    <p>Файл уже в Telegram, значит, на компьютере его можно не держать. Вместо него останется лёгкая заглушка: двойной щелчок скачает файл снова.</p>
+    <div class="disk"><div class="dl"><b id="dused"></b><span>занято из 476 ГБ</span></div><div class="track"><i id="dbar"></i></div></div>
+    <ul id="dfiles"></ul>
+    <button class="btn main" id="dgo" type="button"></button>
+  </article>
+  <article class="pane parts">
+    <h2>Файлы любого размера</h2>
+    <p>Фильм в 8K на 7,4 ГБ? Просто положите его в папку. TgDrive сам разделит его на части, а при скачивании соберёт точно таким, каким он был.</p>
+    <div class="movie" data-scene="dune"><span class="pill">Пустыня 8K.mp4</span></div>
+    <div class="cuts" role="img" aria-label="Файл разрезан на четыре части: три по 2000 мегабайт и одна 1578"><i style="flex:2000">2000 МБ</i><i style="flex:2000">2000 МБ</i><i style="flex:2000">2000 МБ</i><i style="flex:1578">1578 МБ</i></div>
+  </article>
+</section>
+
+<section id="view" class="sheet" data-trail="up"><div class="wrap">
+  <div class="split"><h2>Открывайте из облака, не скачивая</h2>
+  <p>Видео и музыка идут потоком с любого места. Документы, таблицы и содержимое архивов видны прямо в окне.</p></div>
+  <div class="tabs" role="tablist" aria-label="Что открыть" id="tabs"></div>
+  <div class="screen" id="screen" role="tabpanel" tabindex="0"></div>
+</div></section>
+
+<section id="bot" class="wrap pair flip" data-trail="up">
+  <article class="pane usb">
+    <h2>Подключайте устройства по USB</h2>
+    <p>Камера, телефон, диск или флешка откроются в TgDrive как в Проводнике. Выбирайте файлы и ставьте на загрузку в очередь: хоть один снимок, хоть всю карту памяти.</p>
+    <div id="usb"></div>
+  </article>
+  <article class="pane chat">
+    <h2>Лёгкий импорт в&nbsp;облако из Telegram</h2>
+    <p>Друг прислал видео? Перешлите его своему боту прямо в Telegram, и файл сохранится в вашем облаке, в папке «Из Telegram».</p>
+    <div id="chat"></div>
+  </article>
+</section>
+
+<section class="sheet" data-trail="loop"><div class="wrap">
+  <div class="two store">
+    <div class="txt">
+      <h2>Файлы лежат в вашей группе, а не у нас</h2>
+      <p>Каждая папка становится темой в группе, которую создали вы. Пишет туда ваш собственный бот. Промежуточного сервера у TgDrive нет: программа говорит с Telegram напрямую.</p>
+      <p>Список файлов тоже хранится в группе. Новое устройство подключается кодом с того, что уже работает, и сразу видит всё облако.</p>
+    </div>
+    <div class="map" id="map"></div>
+  </div>
+  <ul class="more" id="more"></ul>
+</div></section>
+
+<section id="themes" class="wrap">
+  <div class="split"><h2>13 тем, у каждой день и ночь</h2>
+  <p>Нажмите любую: сайт перекрасится так же, как окно программы. В самом TgDrive можно собрать свою, поставить фото на фон или загрузить тему из Telegram.</p></div>
+  <div class="seg" role="group" aria-label="День или ночь" id="mode"></div>
+  <div class="swatches" id="swatches"></div>
+</section>
+
+<section class="sheet"><div class="wrap two qa">
+  <div id="start">
+    <h2>Настроить нужно один раз</h2>
+    <ol>
+      <li><b>Возьмите ключи</b><span>На my.telegram.org создайте приложение и скопируйте api_id и api_hash.</span></li>
+      <li><b>Создайте бота</b><span>Напишите @BotFather команду /newbot и возьмите токен.</span></li>
+      <li><b>Заведите группу</b><span>Включите в ней «Темы» и сделайте бота администратором с правом управлять темами.</span></li>
+      <li><b>Подключите TgDrive</b><span>Вставьте ключи в настройки, напишите в группе /bind и добавьте первую папку.</span></li>
+    </ol>
+  </div>
+  <div id="faq">
+    <h2>Вопросы</h2>
+    <details open><summary>Кто видит мои файлы?</summary><p>Только участники вашей группы и бот, которого создали вы. Доступ к группе можно полностью закрыть, и тогда файлы защищает сам ваш аккаунт Telegram. Передаются они по зашифрованному соединению. Для полной уверенности включите в Telegram двухэтапную аутентификацию.</p></details>
+    <details><summary>Нужно ли платить за место?</summary><p>Нет. TgDrive не продаёт место и не ограничивает объём: файлы лежат в вашем Telegram. Правила хранения задаёт сам Telegram.</p></details>
+    <details><summary>Что будет, если интернет оборвётся?</summary><p>Очередь не теряется. Отправка продолжится сама с того места, где остановилась, в том числе после перезапуска программы.</p></details>
+    <details><summary>Скачанный файл может затереть мой?</summary><p>Нет. Если файл с таким именем уже есть, рядом появится «имя (1)».</p></details>
+    <details><summary>Это официальная программа Telegram?</summary><p>Нет, TgDrive это независимая программа. Она работает через открытые возможности Telegram для ботов и приложений.</p></details>
+  </div>
+</div></section>
+
+<section id="download" class="wrap" data-trail="low">
+  <div class="split"><h2>TgDrive для ваших устройств</h2>
+  <p>Одно облако на всех ваших экранах. Начните на одном устройстве и продолжите на любом другом.</p></div>
+  <div class="poster" id="poster" role="img" aria-label="Монитор, ноутбук и два телефона с TgDrive на экранах"></div>
+  <div class="plats" id="plats"></div>
+  <div class="safe" id="safe"></div>
+</section>
+</main>
+
+<footer class="sheet"><div class="wrap">
+  <a class="brand" href="#top"><span data-logo></span>TgDrive</a>
+  <nav aria-label="Разделы внизу"><a href="#sync">Возможности</a><a href="#themes">Темы</a><a href="#start">Настройка</a><a href="#faq">Вопросы</a><a href="#download">Скачать</a></nav>
+  <small>Независимая программа, не связана с Telegram. Windows, Android, Google Play, Mac, iPhone, App Store и Telegram: товарные знаки их владельцев.</small>
+</div></footer>
+
+<dialog id="soon" aria-labelledby="soonh"><div id="soonpic" aria-hidden="true"></div><div class="in"><h2 id="soonh"></h2><p id="soonp"></p><form method="dialog"><button class="btn main">Понятно</button></form></div></dialog>
+
+<script src="art.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
