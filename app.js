@@ -5,22 +5,22 @@ const esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
 const R=document.documentElement,calm=matchMedia('(prefers-reduced-motion:reduce)');
 const saved=(()=>{try{return JSON.parse(localStorage.getItem('tgdrive-site-2'))||{}}catch{return{}}})();
 
-/* ---------- Кнопки платформ: ссылок на скачивание пока нет, вместо них окно «Скоро».
-   Когда появятся, впишите адрес в `url`, и кнопка станет обычной ссылкой. ---------- */
+/* ---------- Кнопки платформ: `url` скачивает файл релиза, `l` надпись на такой кнопке. Пусто: кнопка открывает окно «Скоро».
+   Новый релиз: поменяйте здесь `url`, а в `SAFE` ниже отчёт о том же файле. ---------- */
 const PLATS=[
- {id:'win',n:'Windows',url:'',s:['Скоро для Windows','Скачать программу'],w:'TgDrive для Windows скоро можно будет скачать прямо здесь.',p:'Управляйте своим облаком с компьютера или ноутбука. Папки, видео и поиск в одном окне.'},
- {id:'droid',n:'Android',url:'',s:['Скоро в','Google Play'],w:'TgDrive скоро появится в Google Play.',p:'Облако в вашем кармане. Фото, видео и папки телефона всегда под рукой.'},
+ {id:'win',n:'Windows',url:'https://github.com/uabordercrossing/tgdrive-releases/releases/download/v1.0.389/TgDrive-1.0.389.zip',l:['Для Windows','Скачать программу'],s:['Скоро для Windows','Скачать программу'],w:'TgDrive для Windows скоро можно будет скачать прямо здесь.',p:'Управляйте своим облаком с компьютера или ноутбука. Папки, видео и поиск в одном окне.'},
+ {id:'droid',n:'Android',url:'https://github.com/uabordercrossing/tgdrive-releases/releases/download/v1.0.365/TgDrive-1.0.365.apk',l:['Для Android','Скачать APK'],s:['Скоро в','Google Play'],w:'TgDrive скоро появится в Google Play.',p:'Облако в вашем кармане. Фото, видео и папки телефона всегда под рукой.'},
  {id:'mac',n:'Mac',url:'',s:['Скоро в','Mac App Store'],w:'TgDrive скоро появится в Mac App Store.',p:'Управляйте своим облаком с MacBook или iMac. Папки, видео и поиск в одном окне.'},
  {id:'ios',n:'iPhone',url:'',s:['Скоро в','App Store'],w:'TgDrive скоро появится в App Store.',p:'Облако в вашем кармане. Фото, видео и файлы iPhone всегда под рукой.'}];
 const get=(p,cls,inner)=>p.url?`<a class="${cls}" href="${esc(p.url)}">${inner}</a>`:`<button type="button" class="${cls}" data-soon="${p.id}" aria-haspopup="dialog">${inner}</button>`;
 $('[data-gets]').innerHTML=PLATS.map(p=>get(p,'get',os(p.id)+p.n)).join('');
-$('#plats').innerHTML=PLATS.map(p=>`<article class="plat"><h3>${os(p.id)}${p.n}</h3><p>${p.p}</p>${get(p,'shop',`${store(p.id)}<span><small>${p.url?p.s[0].replace('Скоро для','Для').replace('Скоро в','Скачать в'):p.s[0]}</small>${p.s[1]}</span>`)}</article>`).join('');
-/* Настоящие отчёты VirusTotal о файлах релиза. Новый релиз: проверьте новые файлы и замените версию, дату, `sha` и `of`
+$('#plats').innerHTML=PLATS.map(p=>`<article class="plat"><h3>${os(p.id)}${p.n}</h3><p>${p.p}</p>${get(p,'shop',`${store(p.url&&p.id==='droid'?'apk':p.id)}<span><small>${(p.url?p.l:p.s)[0]}</small>${(p.url?p.l:p.s)[1]}</span>`)}</article>`).join('');
+/* Настоящие отчёты VirusTotal о файлах релиза. Новый релиз: проверьте новые файлы и замените дату, `v`, `sha` и `of`
    (сколько антивирусов проверило). Нашёл хоть один: строку не ставить. Пусто: отметки на странице нет. */
-const SAFE={v:'1.0.365',d:'26 декабря 2026',files:[
- {n:'Windows',of:67,sha:'40a4f5db60f43365a6fca5b23bdb9e2c6cce053c94c8d4c635783dfd611fbb86'},
- {n:'Android',of:68,sha:'22ebc7beeb82daff7718b9ab28ee5f58a7c1ec3fd252f031aef2ae13bcfcea4f'}]};
-if(SAFE.files.length)$('#safe').innerHTML=`${ic('shield')}<div><b>Проверено на VirusTotal</b><span>Версия ${SAFE.v} для ${SAFE.files.map(f=>f.n).join(' и ')}, ${SAFE.d}. Угроз не найдено.</span></div><nav aria-label="Отчёты VirusTotal">${SAFE.files.map(f=>`<a href="https://www.virustotal.com/gui/file/${f.sha}" target="_blank" rel="noopener">${f.n}: 0 угроз<small>${f.of} антивирусов, отчёт</small></a>`).join('')}</nav>`;
+const SAFE={d:'26 декабря 2026',files:[
+ {n:'Windows',v:'1.0.389',of:68,sha:'6fa1daa655698c32228b30376b8af9ece2c8f620606707ab2044961f498ce392'},
+ {n:'Android',v:'1.0.365',of:68,sha:'22ebc7beeb82daff7718b9ab28ee5f58a7c1ec3fd252f031aef2ae13bcfcea4f'}]};
+if(SAFE.files.length)$('#safe').innerHTML=`${ic('shield')}<div><b>Проверено на VirusTotal</b><span>${SAFE.files.map(f=>f.n+' '+f.v).join(' и ')}, ${SAFE.d}. Угроз не найдено.</span></div><nav aria-label="Отчёты VirusTotal">${SAFE.files.map(f=>`<a href="https://www.virustotal.com/gui/file/${f.sha}" target="_blank" rel="noopener">${f.n}: 0 угроз<small>${f.of} антивирусов, отчёт</small></a>`).join('')}</nav>`;
 $('#poster').innerHTML=poster();
 document.addEventListener('click',e=>{const b=e.target.closest('[data-soon]');if(!b)return;const p=PLATS.find(x=>x.id===b.dataset.soon);
  $('#soonpic').innerHTML=soonPic(p.id);$('#soonh').textContent='TgDrive для '+p.n+' скоро';$('#soonp').textContent=p.w+' Эта же кнопка сразу приведёт к скачиванию.';$('#soon').showModal()});
