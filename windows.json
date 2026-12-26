@@ -1,4 +1,4 @@
 {
- "signed": "{\"platform\": \"windows\", \"build\": 365, \"version\": \"1.0.365\", \"url\": \"https://github.com/uabordercrossing/tgdrive-releases/releases/download/v1.0.365/TgDrive-1.0.365.zip\", \"size\": 11068551, \"sha256\": \"40a4f5db60f43365a6fca5b23bdb9e2c6cce053c94c8d4c635783dfd611fbb86\", \"notes\": [\"Кнопка «Доступно обновление»: программа обновляется сама\", \"«Открыть в Telegram» у файла в облаке: открывает сообщение с этим файлом\", \"Несколько файлов, пересланных боту вместе, сразу видны на всех устройствах\"]}",
- "sig": "49bb70a89616b87092f28983d63863e0e0dd4c4496428141e38839e605c23bb3b8429cea6d2b230e1310605a8d72d7820b0a2569e62d3eac2d3a6c55dde70d08"
+ "signed": "{\"platform\": \"windows\", \"build\": 389, \"version\": \"1.0.389\", \"url\": \"https://github.com/uabordercrossing/tgdrive-releases/releases/download/v1.0.389/TgDrive-1.0.389.zip\", \"size\": 11138162, \"sha256\": \"6fa1daa655698c32228b30376b8af9ece2c8f620606707ab2044961f498ce392\", \"notes\": [\"Чаты Telegram: откройте чат, посмотрите его фото, видео и файлы и сохраните нужные в TgDrive\"]}",
+ "sig": "e0aa8a831d29f3f26599930f3ed8905fa0c43bfdf7652f66b283ccb8505aff413c9b6b8cf35a6f9485ba34cac37512784d817397073494bf3c0e031920a01905"
 }
