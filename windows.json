@@ -1,0 +1,4 @@
+{
+ "signed": "{\"platform\": \"windows\", \"build\": 365, \"version\": \"1.0.365\", \"url\": \"https://github.com/uabordercrossing/tgdrive-releases/releases/download/v1.0.365/TgDrive-1.0.365.zip\", \"size\": 11068551, \"sha256\": \"40a4f5db60f43365a6fca5b23bdb9e2c6cce053c94c8d4c635783dfd611fbb86\", \"notes\": [\"Кнопка «Доступно обновление»: программа обновляется сама\", \"«Открыть в Telegram» у файла в облаке: открывает сообщение с этим файлом\", \"Несколько файлов, пересланных боту вместе, сразу видны на всех устройствах\"]}",
+ "sig": "49bb70a89616b87092f28983d63863e0e0dd4c4496428141e38839e605c23bb3b8429cea6d2b230e1310605a8d72d7820b0a2569e62d3eac2d3a6c55dde70d08"
+}
